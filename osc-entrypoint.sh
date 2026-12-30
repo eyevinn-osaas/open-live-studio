@@ -8,7 +8,6 @@ export PORT="${PORT:-8080}"
 cat > /usr/share/nginx/html/env-config.js <<EOF
 window._env_ = {
   OPEN_LIVE_URL: "${OPEN_LIVE_URL:-}",
-  OSC_PAT: "${OSC_PAT:-}",
 };
 EOF
 
